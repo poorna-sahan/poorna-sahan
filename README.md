@@ -2,7 +2,7 @@
 
   <p><code>&lt;/&gt;</code></p>
 
-  <h1>Hi <img src="https://raw.githubusercontent.com/poorna-sahan/poorna-sahan/main/wave.gif" width="36" alt="Waving hand" />, I'm Poorna Sahan</h1>
+ <h1>Hi <img src="https://user-images.githubusercontent.com/74038190/212744130-23b3a691-1a75-4366-b8ce-425609926243.gif" width="36" alt="Waving hand" />, I'm Poorna Sahan</h1>
   <h3>Software Engineering Undergraduate | Web Developer &amp; AI Enthusiast</h3>
 
   <p>
