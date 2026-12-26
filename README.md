@@ -1,10 +1,10 @@
+
 <div align="center">
 
-  <!-- Animated Symbol (no extra file upload needed) -->
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&pause=600&color=58A6FF&center=true&vCenter=true&width=220&height=65&lines=%3C%2F%3E;_%2F_;%7B%2F%7D" alt="Animated Code Symbol" />
 
-  <!-- Static Blue-Accented Header -->
-  <h1><span style="color:#58A6FF;">Hi 👋, I'm Poorna Sahan</span></h1>
+  <h1>Hi 👋, I'm Poorna Sahan</h1>
+
   <h3>Software Engineering Undergraduate | Web Developer &amp; AI Enthusiast</h3>
 
   <p>
@@ -17,34 +17,37 @@
 
 <br/>
 
-<table>
-  <tr>
-    <td width="58%" valign="middle">
-      <h3>About Me</h3>
-      <ul>
-        <li>🌱 Currently learning <strong>Artificial Intelligence (AI), Machine Learning &amp; Full-Stack Web Development</strong></li>
-        <li>🎓 Undergraduate in <strong>Software Engineering at OUSL</strong></li>
-        <li>🖤 Building clean, minimalist, and practical web applications</li>
-        <li>📫 Reach me at <a href="mailto:poornasahan.p@gmail.com"><strong>poornasahan.p@gmail.com</strong></a></li>
-      </ul>
-    </td>
-    <td width="42%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/poorna-sahan/poorna-sahan/main/tec.gif" width="240" alt="Tech animation" />
-    </td>
-  </tr>
-</table>
+<h3>About Me</h3>
 
-<br/>
+<img align="right" src="https://raw.githubusercontent.com/poorna-sahan/poorna-sahan/main/tec.gif" width="270" alt="Animated Tech Visualization" />
+
+<p>
+  I'm a Software Engineering undergraduate passionate about building modern web applications and exploring emerging technologies.
+</p>
+
+<ul>
+  <li>🌱 Currently learning <strong>Artificial Intelligence, Machine Learning &amp; Full-Stack Development</strong></li>
+  <li>🎓 Studying <strong>Software Engineering at OUSL</strong></li>
+  <li>💻 Interested in creating clean, modern and practical applications</li>
+  <li>🧠 Exploring AI technologies and innovative software solutions</li>
+  <li>📫 Email: <a href="mailto:poornasahan.p@gmail.com"><strong>poornasahan.p@gmail.com</strong></a></li>
+</ul>
+
+<br clear="all"/>
+
+---
 
 <h3 align="center">GitHub Activity</h3>
 
 <div align="center">
+
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=poorna-sahan&theme=dark&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak Stats" />
+
 </div>
 
 <br/>
 
-<h3 align="center">Connect</h3>
+<h3 align="center">Connect With Me</h3>
 
 <p align="center">
   <a href="mailto:poornasahan.p@gmail.com">
