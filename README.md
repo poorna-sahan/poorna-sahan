@@ -1,13 +1,15 @@
 <div align="center">
 
-  <p><code>&lt;/&gt;</code></p>
+  <!-- Animated Symbol (no extra file upload needed) -->
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&pause=600&color=58A6FF&center=true&vCenter=true&width=220&height=65&lines=%3C%2F%3E;_%2F_;%7B%2F%7D" alt="Animated Code Symbol" />
 
- <h1>Hi <img src="https://user-images.githubusercontent.com/74038190/212744130-23b3a691-1a75-4366-b8ce-425609926243.gif" width="36" alt="Waving hand" />, I'm Poorna Sahan</h1>
+  <!-- Static Blue-Accented Header -->
+  <h1><span style="color:#58A6FF;">Hi 👋, I'm Poorna Sahan</span></h1>
   <h3>Software Engineering Undergraduate | Web Developer &amp; AI Enthusiast</h3>
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=poorna-sahan&label=Profile%20views&color=23272E&style=flat-square" alt="Profile views" />
-    <img src="https://img.shields.io/badge/Sri%20Lanka-OUSL%20SE-161B22?style=flat-square&logo=github&logoColor=8B949E" alt="OUSL SE" />
+    <img src="https://img.shields.io/badge/Sri%20Lanka-OUSL%20SE-161B22?style=flat-square&logo=github&logoColor=58A6FF" alt="OUSL SE" />
     <img src="https://img.shields.io/badge/Focus-AI%20%26%20Full--Stack-161B22?style=flat-square" alt="Focus" />
   </p>
 
@@ -37,7 +39,7 @@
 <h3 align="center">GitHub Activity</h3>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=poorna-sahan&theme=dark&background=0D1117&border=30363D&stroke=30363D&ring=E6EDF3&fire=F0F6FC&currStreakLabel=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=poorna-sahan&theme=dark&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak Stats" />
 </div>
 
 <br/>
@@ -46,10 +48,10 @@
 
 <p align="center">
   <a href="mailto:poornasahan.p@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-161B22?style=for-the-badge&logo=gmail&logoColor=E6EDF3" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-161B22?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Gmail" />
   </a>
   <a href="https://github.com/poorna-sahan">
-    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" alt="GitHub" />
   </a>
 </p>
 
