@@ -29,7 +29,7 @@
       </ul>
     </td>
     <td width="42%" align="center" valign="middle">
-      <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,100:2D333B&height=175&section=header&text=CODE%20%7C%20AI&fontSize=30&fontColor=E6EDF3&fontAlignY=52&desc=Minimal%20Systems%20%E2%80%A2%20Clean%20UI&descAlignY=74&descSize=13" alt="Aesthetic Banner" />
+      <img src="https://raw.githubusercontent.com/poorna-sahan/poorna-sahan/main/tec.gif" width="240" alt="Tech animation" />
     </td>
   </tr>
 </table>
